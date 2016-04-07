@@ -3,7 +3,9 @@
 
 ## C'est quoi ?
 
-Il s'agit d'un programme qui construit puis manipule un B-arbre (recherche, supression). En quelques mots, un B-arbre est une structure de stockage de données dans une Base de Données. Son avantage est d'effectuer des opérations d'insertion et de supression en un temps optimisé, intéressant pour les grandes bases de données.
+Il s'agit d'un programme qui construit puis manipule un [B-arbre](https://fr.wikipedia.org/wiki/Arbre_B) (recherche, supression). 
+
+En quelques mots, un B-arbre est une structure de stockage de données dans une Base de Données. Son avantage est d'effectuer des opérations d'insertion et de suppression en un temps optimisé, intéressant pour gérer les gros volumes de données.
 
 ## Avec quels outils ?
 
