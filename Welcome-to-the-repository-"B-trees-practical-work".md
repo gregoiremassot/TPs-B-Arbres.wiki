@@ -1,3 +1,6 @@
+![](https://github.com/gregoiremassot/TPs-B-Arbres/blob/master/Screenshots/Screenshot_1.PNG)
+![](https://github.com/gregoiremassot/TPs-B-Arbres/blob/master/Screenshots/Screenshot_2.PNG)
+
 ## What is it ?
 
 This program builds and handles a B-Tree (display, search, deletion). 
